@@ -1,2 +1,13 @@
 # AI-Exam-Protection
-AI Exam Protection is a robotics and AI-based project using the SerBot II robot for exam hall monitoring.  Project Teams: Robotics &amp; Hardware, AI/CV, Backend &amp; IoT, Frontend &amp; Dashboard, and Integration.  
+
+AI Exam Protection is a robotic, AI-based system designed to support exam hall monitoring using the SerBot II robot, computer vision, and a web dashboard.
+
+## Project Teams
+
+This project combines multiple specializations:
+
+- **Robotics & Hardware:** Controlling the SerBot II robot
+- **AI / CV:** Computer Vision and cheating detection
+- **Backend & IoT:** Sensors, data, and connectivity
+- **Frontend & Dashboard:** Live monitoring interface
+- **Integration:** Connecting all teams together
