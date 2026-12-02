@@ -10,4 +10,4 @@ This project combines multiple specializations:
 - **AI / CV:** Computer Vision and cheating detection
 - **Backend & IoT:** Sensors, data, and connectivity
 - **Frontend & Dashboard:** Live monitoring interface
-- **Integration:** Connecting all teams together
+
